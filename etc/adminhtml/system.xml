@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="magesuite_instant_purchase" translate="label" sortOrder="250" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Instant Purchase</label>
+            <tab>magesuite</tab>
+            <resource>MageSuite_InstantPurchase::configuration</resource>
+            <include path="MageSuite_InstantPurchase::system/order_history.xml"/>
+        </section>
+    </system>
+</config>
